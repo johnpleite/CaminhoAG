@@ -45,15 +45,14 @@ python generate_map.py --linhas 20 --colunas 30 --probabilidade-paredes 0.3
 
 ## Aptidão e algoritmo
 
-A aptidão utilizada é a soma dos passos, curvas e das penalidades de segurança.  
+A aptidão utilizada é a soma dos passos e das penalidades de segurança.
 Cada posição na matriz que o caminho passa é considerada um passo.  
-Uma curva é classificada como uma mudança de direção entre dois passos.  
 E para cada posição percorrida (exceto o ponto inicial), cada parede nos anéis de distância de  
 Chebyshev 1 e 2 adiciona um ponto de penalidade, determinada como uma penalidade de segurança.
 
 A população inicial contém permutações de todos os objetivos presentes. A busca em largura
-calcula os trechos viáveis entre cada par de pontos. A aptidão soma passos,
-curvas e penalidades de segurança na rota completa. Em cada geração, os
+calcula os trechos viáveis entre cada par de pontos. A aptidão soma passos e
+penalidades de segurança na rota completa. Em cada geração, os
 melhores indivíduos são preservados (elitismo) e os demais são criados com
 crossover e mutação de permutação. Para um objetivo, existe apenas uma ordem e
 a avaliação termina após a primeira geração. Porém, com vários objetivos a evolução

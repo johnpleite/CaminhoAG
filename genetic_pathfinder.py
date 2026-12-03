@@ -31,7 +31,7 @@ class Evaluation:
 
     @property
     def cost(self) -> int:
-        return self.steps + self.turns + self.safety_penalty
+        return self.steps + self.safety_penalty
 
 
 @dataclass(frozen=True)
@@ -472,7 +472,7 @@ def main() -> None:
     print(render_grid(grid, evaluation.path, args.inicio, route_goals))
     print(f"\nCaminho encontrado: {'sim' if evaluation.reached_goal else 'nao'}")
     print(f"Quantidade de passos: {evaluation.steps}")
-    print(f"Quantidade de curvas: {evaluation.turns}")
+    #print(f"Quantidade de curvas: {evaluation.turns}")
     print(f"Penalidade de segurança: {evaluation.safety_penalty}")
     print(f"Aptidão: {evaluation.cost}")
     print(f"Quantidade de gerações: {result.generations}")
